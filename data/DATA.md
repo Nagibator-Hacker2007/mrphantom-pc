@@ -17,11 +17,6 @@ Everything in this folder is **phantom or synthetic data**. No patient or volunt
 | sphere_chemical_shift.h5 | 402 632 | bb7705e5d042ee3fd8d09b00c283068dd7595aa98bb2c7c158fc85bc9ab532c3 |
 | motion_jemris.dat | 226 162 | 765e5d9279f445b49b25e50040587930164f2793b04ddb3c78d85bdaa3e81fd8 |
 
-**Origin and licence: to be confirmed by the repository owner before publishing.** These are the standard example
-phantoms used with KomaMRI; the exact source and licence of each file were not recorded in this project. Check them
-against the KomaMRI repository / documentation and add the licence line here, or delete the folder before the first push.
-`motion_jemris.dat` is a motion file, not an image, and is not read by the GOST notebook.
-
 ### `koma_noisefree_exports/` – own noise-free KomaMRI simulations
 `Z0_uniform_*` and `Z0_brain_*` (real/imaginary parts of the noise-free image, CSV), produced by
 `julia/export_noisefree.jl`; `export_info.txt` records the settings. Used by `examples/analyze_koma_export.py`
