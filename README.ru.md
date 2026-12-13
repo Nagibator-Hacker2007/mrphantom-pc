@@ -132,4 +132,4 @@ r2 = GostCore.analyze_robust(img1, img2)      # ОСШ по разности д�
 прежний вариант (ROI 25 % у центра) сохранён как `gost_metrics_legacy`.
 
 ## Структура репозитория и данные
-См. `docs/STRUCTURE.md`, `data/DATA.md` и `docs/GITHUB_PUSH.md`.
+См. `docs/STRUCTURE.md`, `data/DATA.md`.
