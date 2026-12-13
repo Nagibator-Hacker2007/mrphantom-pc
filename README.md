@@ -129,8 +129,7 @@ r = GostCore.analyze_robust(img)              # RobustResult: snr, piu, u, u_smo
 r2 = GostCore.analyze_robust(img1, img2)      # SNR from the difference of two scans
 ```
 `gost_metrics` (used by the notebooks) now follows the GOST (ROI >= 85 % of the object, far-background SNR); the former
-25 % central ROI version is kept as `gost_metrics_legacy`. The notebooks themselves were not run in the cloud (no KomaMRI there):
-run them once on your PC after replacing the three files.
+25 % central ROI version is kept as `gost_metrics_legacy`.
 
 ## Repository layout and data
 See `docs/STRUCTURE.md`, `data/DATA.md` and `docs/GITHUB_PUSH.md`.
