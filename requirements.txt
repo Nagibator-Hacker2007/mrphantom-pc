@@ -1,0 +1,8 @@
+numpy
+scipy
+pandas
+h5py
+matplotlib
+pytest
+pydicom   # only for tools/anonymize_dicom.py
+nibabel   # only for examples/analyze_nifti_robust.py

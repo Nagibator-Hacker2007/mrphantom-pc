@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.venv/
+# real patient / volunteer data must never be committed
+anon_out/
+KEY_*.csv
+*.dcm
+DICOMDIR
+# large third-party data: download separately, see data/DATA.md
+data/ptb/
+data/large/
+*.zip

@@ -1,0 +1,17 @@
+phantom,apod,SNR_true,bg_err_pct,diff_err_pct,PIU_noisefree,U_noisefree,roi_share,ring_std_over_S
+uniform,False,10,-0.32,1.13,96.03,1.02,0.86,0.01
+uniform,False,20,-1.22,0.16,96.03,1.02,0.86,0.01
+uniform,False,50,-9.81,0.23,96.03,1.02,0.86,0.01
+uniform,False,100,-30.69,0.12,96.03,1.02,0.86,0.01
+uniform,True,10,0.5,0.61,99.85,0.05,0.86,0.0
+uniform,True,20,0.25,0.25,99.85,0.05,0.86,0.0
+uniform,True,50,0.09,0.31,99.85,0.05,0.86,0.0
+uniform,True,100,-0.25,0.09,99.85,0.05,0.86,0.0
+brain-like,False,10,-0.42,0.77,43.2,22.57,0.86,0.01
+brain-like,False,20,-2.26,0.35,43.2,22.57,0.86,0.01
+brain-like,False,50,-16.52,0.03,43.2,22.57,0.86,0.01
+brain-like,False,100,-44.63,0.29,43.2,22.57,0.86,0.01
+brain-like,True,10,0.74,0.73,46.08,20.27,0.86,0.0
+brain-like,True,20,0.23,0.51,46.08,20.27,0.86,0.0
+brain-like,True,50,0.18,0.05,46.08,20.27,0.86,0.0
+brain-like,True,100,0.11,0.08,46.08,20.27,0.86,0.0

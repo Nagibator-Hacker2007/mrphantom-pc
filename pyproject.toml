@@ -1,0 +1,15 @@
+[project]
+name = "mrphantom-qc"
+version = "0.3.0"
+description = "MRI phantom image-quality metrics (SNR, uniformity) after GOST R 59092-2020"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["numpy", "scipy"]
+license = { text = "MIT" }
+
+[project.optional-dependencies]
+examples = ["pandas", "h5py", "matplotlib"]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["mrphantom_qc"]

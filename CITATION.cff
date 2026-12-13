@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "mrphantom-qc: MRI phantom image-quality metrics after GOST R 59092-2020"
+version: 0.3.0
+authors:
+  - family-names: Sarmin
+    given-names: Vladislav V.
+license: MIT
