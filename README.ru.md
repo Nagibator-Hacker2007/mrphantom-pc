@@ -129,8 +129,7 @@ r = GostCore.analyze_robust(img)              # RobustResult: snr, piu, u, u_smo
 r2 = GostCore.analyze_robust(img1, img2)      # ОСШ по разности двух сканов
 ```
 `gost_metrics` (его вызывают блокноты) теперь соответствует ГОСТ (ROI не менее 85 % объекта, ОСШ по дальнему фону);
-прежний вариант (ROI 25 % у центра) сохранён как `gost_metrics_legacy`. Сами блокноты в облаке не запускались
-(там нет KomaMRI): после замены трёх файлов запустите их один раз у себя.
+прежний вариант (ROI 25 % у центра) сохранён как `gost_metrics_legacy`.
 
 ## Структура репозитория и данные
 См. `docs/STRUCTURE.md`, `data/DATA.md` и `docs/GITHUB_PUSH.md`.
