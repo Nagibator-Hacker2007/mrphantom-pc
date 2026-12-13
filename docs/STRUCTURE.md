@@ -13,7 +13,6 @@
 | `results/` | CSV tables and PNG figures produced by the scripts |
 | `data/` | small phantoms and exports; see `data/DATA.md` |
 | `tools/anonymize_dicom.py` | DICOM anonymisation for real scans (keep them out of git) |
-| `docs/` | this file and `GITHUB_PUSH.md` |
 
 Standard: GOST R 59092-2020, clauses 7.1.1.4 (SNR from two scans), 7.1.3.4 (SNR from background), 7.2.1.4 (non-uniformity U).
 PIU is not defined in the standard and is reported separately.
