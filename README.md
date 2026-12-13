@@ -132,4 +132,4 @@ r2 = GostCore.analyze_robust(img1, img2)      # SNR from the difference of two s
 25 % central ROI version is kept as `gost_metrics_legacy`.
 
 ## Repository layout and data
-See `docs/STRUCTURE.md`, `data/DATA.md` and `docs/GITHUB_PUSH.md`.
+See `docs/STRUCTURE.md`, `data/DATA.md`.
